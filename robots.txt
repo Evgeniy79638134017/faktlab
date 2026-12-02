@@ -44,3 +44,4 @@ User-agent: YandexAdditional
 Allow: /
 
 Sitemap: https://faktlab.ru/sitemap.xml
+Sitemap: https://faktlab.ru/park/sitemap.xml
