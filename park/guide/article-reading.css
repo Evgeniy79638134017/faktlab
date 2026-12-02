@@ -1,0 +1,14 @@
+/* park-guides-editorial-v2 */
+.article-section + .article-section{margin-block-start:1.65rem}
+.article-section h2{font-size:clamp(1.4rem,4.3vw,2rem);line-height:1.15}
+.article-section p{margin-bottom:.7rem}
+.article-checklist{background:#edf3e6;border:1px solid #c4d6be;border-radius:.9rem;padding:1.05rem 1.25rem;margin-block:1.55rem}
+.article-checklist h2{font-size:clamp(1.24rem,4vw,1.65rem);margin-bottom:.65rem}
+.article-checklist ul{padding-left:1.2rem;margin:.4rem 0 0}
+.article-checklist li + li{margin-top:.42rem}
+.article-copy{display:inline-flex;align-items:center;min-height:44px;padding:.44rem .7rem;margin-top:.75rem;background:#e0ecd5;border:1px solid #698467;border-radius:.55rem;color:#19362a;font:inherit;font-size:.94rem;font-weight:700;cursor:pointer}
+.article-copy:hover,.article-copy:focus-visible{background:#d3e4c4}
+.article-copy-feedback:not(:empty){margin-top:.55rem;color:#35533f;font-size:.92rem}
+.article-invitation h2{font-size:clamp(1.35rem,4vw,1.8rem);margin:0 0 .58rem}
+.article-invitation p{font-size:1em;color:inherit;margin-bottom:.83rem}
+@media(max-width:33rem){.article-section + .article-section{margin-block-start:1.3rem}.article-checklist{padding:1rem}}
