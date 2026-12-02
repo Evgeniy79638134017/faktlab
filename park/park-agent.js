@@ -9,8 +9,9 @@
   const QUESTS = ["Посмотреть семейные квесты", "#quests"];
   const VISIT = ["Перед поездкой", "#visit"];
   const MAP_LINK = ["Карточка парка в 2ГИС", MAP];
+  const PHONE_LINK = ["Позвонить в парк", "tel:+79145539900"];
   const guide = (slug) => ["Гид: подробности", "guide/articles/" + slug + ".html"];
-  const PRICE = "Платные условия уточните у парка. В работающей версии сайта план визита можно скачать в PDF и использовать как ориентир, не как подтверждение цены или брони.";
+  const PRICE = "Стоимость экскурсий, занятий и аренды уточните у парка. PDF поможет спланировать поездку; он не подтверждает цену и бронь.";
 
   // Entries: ID, heading, Russian search patterns, answer, guide slug, next action.
   const facts = [
@@ -27,7 +28,7 @@
     ["price", "Стоимость и условия", /цен[аыуе]|прайс|тариф|стоимост|сколько (?:сто[ия]т|платить|денег|будет по деньгам|обойд[еуы]тся)|почем|платн|оплат|предоплат|возврат.{0,10}денег|рубл|дорого|дешев|бюджет|скидк|смет/,
       PRICE, "besplatnyy-vhod", PDF],
     ["booking", "Запись и бронь", /записат|запишите|запись|записыв|заброни|брон[ьи]|брониров|заявк|есть ли мест|свободн[а-я]* (?:мест|слот|дат)|как попаст/,
-      "Экскурсии и мастер-классы проходят по предварительной записи. Семейную зону бронируют отдельно. Этот чат не отправляет заявку и не подтверждает запись: дату и условия уточняйте у парка.", "progulka-vdvoem", PLAN],
+      "Позвоните в парк, чтобы записаться на экскурсию, мастер-класс или забронировать беседку. Назовите желаемую дату и сколько вас будет. Чат не подтверждает бронь.", "progulka-vdvoem", PHONE_LINK],
     ["school", "Экскурсии", /экскурс|экскурсовод|(?:школь|ученик)|(?:с|для|целым|наш) класс(?:ом|а|у)?(?: |$)|групп[аыуе]|урок.{0,20}растен|гидом/,
       "Экскурсии проходят по записи. Среди тем для школьников в гиде указаны редкие растения Приамурья, ароматные травы и хвойные. Длительность, состав программы и условия для вашей группы уточните у парка.", "shkolnaya-ekskursiya", PLAN],
     ["pair", "Экскурсия для двоих", /(?:экскурс|гидом).*?(?:нас двое|двоих|вдвоем|двух|на 2|для 2)|(?:двое|двоих|вдвоем|для двоих).*?(?:экскурс|гидом)/,
@@ -67,15 +68,17 @@
     ["children", "Прогулка с детьми", /с детьми|ребенк|ребенок|для детей|с малыш|детям|детск|семь[ейю]/,
       "Для семейного визита можно выбрать самостоятельную бесплатную прогулку и посмотреть клумбы или пруд. Для занятий с ведущим нужна запись; программу и возраст участников уточните у парка.", "s-detmi", PLAN],
     ["nursery", "Парк и питомник", /питомник|саженц|рассад|купить.*?растен/,
-      "Карточка одноимённого питомника не подходит для поездки в парк. Не могу подтвердить, что в самом парке продают саженцы. Для прогулки используйте карточку сенсорного парка.", "pitomnik-i-sazhency", MAP_LINK],
-    ["reviews", "Отзывы и фото", /отзыв|фото|фотограф|снимк|2 ?гис|2gis|дубльгис|(?:телефон|контакт|позвонит|связаться)/,
-      "Для отзывов, фото и сведений о связи откройте подтверждённую карточку парка в 2ГИС. Точную метку гостевого входа эта карточка не заменяет.", "otzyvy-i-foto", MAP_LINK],
+      "Для прогулки используйте карточку сенсорного парка. Если едете за саженцами, заранее спросите, что есть в наличии и где их забрать.", "pitomnik-i-sazhency", MAP_LINK],
+    ["contacts", "Как связаться с парком", /(?:^| )(?:телефон[а-яa-z0-9_]*|контакт[а-яa-z0-9_]*|позвони[а-яa-z0-9_]*|куда звони[а-яa-z0-9_]*|как звони[а-яa-z0-9_]*|связаться|как (?:вам |в парк )?написать|куда написать|мессенджер[а-яa-z0-9_]*|номер парка|чат парка|max|макс)(?: |$)/,
+      "Позвоните в парк: +7 (914) 553-99-00. По этому номеру можно узнать, есть ли места на экскурсию, сколько она стоит и где найти гостевой вход.", "gde-vhod", PHONE_LINK],
+    ["reviews", "Отзывы и фото", /отзыв|фото|фотограф|снимк|2 ?гис|2gis|дубльгис/,
+      "Фото, отзывы и ориентир для навигатора есть в карточке парка в 2ГИС. Точную метку гостевого входа лучше спросить у парка.", "otzyvy-i-foto", MAP_LINK],
     ["overview", "Что посмотреть", /что (?:посмотр|поделат|интересн|там есть|это за)|чем заня|сенсорн.{0,10}парк|чувствую|погулять|прогулк|сколько времени|время на осмотр/,
       "В парке можно посмотреть сенсорные клумбы и пруд. В материалах также показана тактильная дорожка; её доступность уточните перед поездкой. Самостоятельная прогулка бесплатна.", "o-sensornom-parke", PLAN]
   ].map(([id, title, pattern, text, slug, action]) => ({ id, title, pattern, text, source: guide(slug), action }));
 
   const sensitive = /здоров|медицин|медсовет|леч[еиу]|лечит|лечат|вылеч|терап|реабилита|диагноз|бол[еи][зит]|врач|лекарств|таблет|противопоказ|аллерг|астм|давлени|беремен|инфаркт|эпилеп|укус|отрав|травм|аутиз|(?:^| )рас(?: |$)|сенсорн.{0,10}перегруз|депресс|тревож|стресс|болит|диабет|бронхит|полезн.{0,12}(?:сну|организ|нерв)/;
-  const personal = /\b[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}\b|(?:\+?\d[\s().-]*){10,}/i;
+  const personal = /\b[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}\b|(?:\+?\d[\s().–—-]*){10,}|мой номер|мой телефон|меня зовут|код из смс/i;
   const fallback = {
     id: "unknown", title: "Нужно уточнить",
     text: "Не могу подтвердить это по материалам сайта и гида. Если ответ важен для поездки, уточните его у парка.",
@@ -98,6 +101,7 @@
     ["Что посмотреть", "Что посмотреть в парке?"],
     ["Экскурсии", "Какие есть экскурсии и как записаться?"],
     ["Квесты", "Какие есть семейные квесты?"],
+    ["Связаться", "Куда позвонить в парк?"],
     ["Доступность", "Можно ли с коляской и есть ли туалет?"]
   ];
   const normalize = (s) => s.toLowerCase().replace(/ё/g, "е").replace(/[^а-яa-z0-9]+/g, " ").trim();
@@ -123,6 +127,7 @@
       if (has("free") && !/адрес|где|как добрат|навигат|нагорн/.test(part)) {
         matched = matched.filter(({ id }) => id !== "address" && (id !== "price" || /платн.{0,15}(?:занят|экскурс)|за что|отдельно/.test(part)));
       }
+      if (has("contacts") && !/где|вход|въезд|как добрат|график|в какое время/.test(part)) matched = matched.filter(({id}) => id !== "address");
       if ((has("bus") || has("nursery")) && !/вход|въезд|адрес парка/.test(part)) matched = matched.filter(({ id }) => id !== "address");
       if (has("hours") && /сад|дорожк|бассейн|цвет|ягод/.test(part) && !/парк.{0,10}(?:работа|откры)|(?:работа|откры).{0,10}парк|график парка/.test(part) && matched.length > 1) {
         matched = matched.filter(({ id }) => id !== "hours");
@@ -209,7 +214,22 @@
     dialog.append(shell);
     document.body.append(trigger, dialog);
 
-    let opener, jumpTarget, pastIntro=false, inPlan=false;
+    let opener, jumpTarget, pastIntro=false, inPlan=false, excursionTopic=false;
+    function resolveQuestion(question) {
+      const text = normalize(question);
+      if (excursionTopic && /^(?:(?:а|и) )?(?:(?:можно|можно ли) )?(?:на двоих|для двоих|вдвоем|нас двое)$/.test(text)) {
+        return "Экскурсия для двоих";
+      }
+      return question;
+    }
+    function rememberTopic(entries) {
+      excursionTopic = entries.some(record => ["school","pair"].includes(record.id));
+    }
+    function approvedMax() {
+      const address = document.querySelector("a[data-max-contact]")?.getAttribute("href");
+      return typeof address === "string" && /^https:\/\/max\.ru\/(?:u\/[A-Za-z0-9_-]{59}|id(?:[0-9]{10}|[0-9]{12})_bot)$/.test(address)
+        ? ["Написать в MAX", address] : null;
+    }
     function placeLauncher() {
       trigger.hidden = !pastIntro || inPlan;
     }
@@ -252,12 +272,16 @@
         el.target = "_blank";
         el.rel = "noopener noreferrer";
         el.setAttribute("aria-label", text + " (откроется в новой вкладке)");
+      } else if (href.startsWith("https://max.ru/")) {
+        el.rel = "noreferrer";
       }
       return el;
     }
     function answer(question) {
       if (!question.trim()) return;
+      question = resolveQuestion(question);
       const entries = search(question);
+      rememberTopic(entries);
       const cards = entries.map((record) => {
         const card = node("section", "park-agent-card");
         card.append(node("h3", "", record.title), node("p", "", record.text));
@@ -267,7 +291,14 @@
           if (record.source[0] === "Гид: подробности") source.setAttribute("aria-label", "Гид: " + record.title.toLowerCase());
           links.append(source);
         }
-        if (record.action) links.append(link(record.action));
+        if (record.action) {
+          const action = link(record.action);
+          if (record.action[1] === PHONE_LINK[1]) links.prepend(action); else links.append(action);
+        }
+        if (record.id === "contacts") {
+          const max = approvedMax();
+          if (max) links.append(link(max));
+        }
         card.append(links);
         return card;
       });
@@ -291,6 +322,7 @@
     dialog.addEventListener("click", (event) => { if (event.target === dialog) dialog.close(); });
     dialog.addEventListener("close", () => {
       input.value = "";
+      excursionTopic = false;
       output.replaceChildren();
       body.scrollTop = 0;
       if (jumpTarget) {
