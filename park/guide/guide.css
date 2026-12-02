@@ -217,3 +217,15 @@ button { cursor: pointer; }
  .guide-index .question-card h3{order:-1;margin-bottom:.65rem}
  .guide-index .card-art{margin:0 -1.05rem .45rem;aspect-ratio:16/9}
 }
+
+
+/* Park guide entry routes */
+.guide-start{margin-block:clamp(18px,3vw,32px)}
+.guide-start h2{margin:0 0 8px;color:#1b362b;font-size:clamp(1.22rem,3vw,1.7rem);line-height:1.2}
+.guide-start .guide-start-items{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.guide-start a{display:flex;flex-direction:column;justify-content:center;min-height:58px;padding:8px 12px;border:1px solid #c1d1bd;border-radius:11px;background:#eef4e8;color:#214c38;text-decoration:none}
+.guide-start strong{font-size:.96rem;line-height:1.26}
+.guide-start small{margin-top:3px;color:#3d584a;font-size:.83rem;line-height:1.27}
+.guide-start a:hover,.guide-start a:focus-visible{border-color:#487359;background:#e3eedb}
+.guide-start a:focus-visible{outline:2px solid #356649;outline-offset:2px}
+@media(max-width:620px){.guide-start .guide-start-items{grid-template-columns:1fr;gap:6px}}
