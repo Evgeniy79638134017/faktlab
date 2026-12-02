@@ -1,0 +1,80 @@
+/* A single sticky camera, independent layers, and a still cover without JavaScript. */
+.approach{position:relative;width:100%;background:#07141d;color:#f3f7ef}
+.approach.is-flight{height:365vh;height:365svh}
+.approach-stage{height:100vh;height:100svh;min-height:380px;position:relative;isolation:isolate;overflow:hidden;background:#07141d}
+.is-flight .approach-stage{height:100vh;height:100svh;position:sticky;top:0}
+.approach-shot,.approach-air,.approach-shade{position:absolute;inset:0;pointer-events:none}
+.approach-shot{background:center/cover no-repeat;transform:translate3d(var(--x,0),var(--y,0),0) scale(var(--z,1));transform-origin:var(--origin,58% 52%);opacity:var(--alpha,0)}
+.is-flight .approach-shot{will-change:transform,opacity}
+.shot-earth{--alpha:1;--origin:63% 49%}
+.shot-earth img{width:100%;height:100%;object-fit:cover;object-position:61% 50%}
+.shot-river{background-image:url('media/amur-wide.webp');background-position:55% 53%;--origin:60% 57%}
+.shot-canopy{background-image:url('media/canopy-wide.webp');background-position:56% 53%;--origin:53% 52%}
+.shot-trail{background-image:url('media/park-summer-05.webp');background-position:52% 56%;--origin:47% 54%}
+.approach:not(.is-flight) .shot-river,.approach:not(.is-flight) .shot-canopy,.approach:not(.is-flight) .shot-trail{display:none}
+.approach-air{inset:-20%;opacity:var(--cloud,0);transform:translate3d(var(--cloud-x,0),var(--cloud-y,0),0) scale(1.18);background:
+ radial-gradient(ellipse at 84% 19%,#d9eaf4df,transparent 34%),
+ radial-gradient(ellipse at 30% 30%,#e5f2f197,transparent 30%),
+ radial-gradient(ellipse at 80% 70%,#a1bdcd83,transparent 24%),
+ radial-gradient(ellipse at 15% 72%,#e4f2f5d1,transparent 35%);mix-blend-mode:screen}
+.approach-shade{background:linear-gradient(0deg,#051118f5 0%,#05111866 23%,transparent 50%),linear-gradient(90deg,#0511189c,transparent 64%),linear-gradient(180deg,#0612176e,transparent 30%)}
+.approach-map{position:absolute;z-index:3;top:15px;right:max(3.3vw,16px);display:inline-flex;align-items:center;min-height:42px;text-decoration:none;font-size:.8rem;font-weight:720;padding:5px 14px;border:1px solid #c3d4cb9a;border-radius:50px;background:#102522bd}
+.approach-map:hover{background:#264740}
+.approach-copy{position:absolute;inset:0;pointer-events:none}
+.approach-cover{position:absolute;inset:auto auto 27% max(5vw,24px);max-width:86%;opacity:var(--cover,1);transform:translate3d(0,var(--cover-y,0px),0)}
+.approach-location{display:flex;align-items:center;gap:.7em;margin-bottom:clamp(9px,1.7vh,20px);font-size:clamp(.7rem,1.1vw,.89rem);line-height:1.3;letter-spacing:.16em;font-weight:750;text-transform:uppercase;color:#d0e8dd}
+.approach-location span{width:16px;height:1px;background:#c4e8db}
+.approach-cover h1{font-size:clamp(3.4rem,10.65vw,11rem);font-weight:500;letter-spacing:-.065em;line-height:1.04;margin:0;padding-bottom:.06em;color:#f4f9f2;text-shadow:0 1px 29px #01101795}
+.approach-cover h1:focus{outline:none}
+@supports (background-clip:text){
+ .is-flight .approach-cover h1{background-image:linear-gradient(0deg,#e5f5eb26,#f7fffdeb),url('media/amur-wide.webp');background-size:100% 100%,100% auto;background-position:center,center var(--title-cut,32%);background-clip:text;color:transparent;text-shadow:none}
+}
+.approach-sub{font:clamp(1.2rem,2.85vw,2.45rem)/1.15 var(--serif);letter-spacing:-.02em;color:#e6eee9;margin:0;max-width:22ch}
+.approach-lines p{position:absolute;inset:auto auto 24% max(5vw,24px);margin:0;max-width:min(76vw,890px);opacity:var(--show,0);transform:translate3d(0,var(--line-shift,0),0);text-shadow:0 2px 22px #01131c}
+.approach-lines small{display:block;font-size:clamp(.72rem,1.15vw,.93rem);text-transform:uppercase;letter-spacing:.18em;font-weight:740;color:#e7f3e8;margin-bottom:12px}
+.approach-lines strong{display:block;font:500 clamp(2.8rem,8.6vw,8.5rem)/.99 var(--serif);letter-spacing:-.063em;color:#fffefa;text-wrap:balance}
+.approach-rail{position:absolute;z-index:1;top:36%;right:max(2vw,12px);display:grid;justify-items:center;gap:10px;color:#f2f9f2;font-size:.7rem;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:.11em;text-shadow:0 1px 5px #06131b,0 1px 4px #06131b}
+.approach-rail i{width:1px;height:clamp(60px,18vh,142px);background:#e5f1e354;position:relative}
+.approach-rail i::after{content:"";display:block;position:absolute;inset:0;background:#e6f2e5;transform:scaleY(var(--approach-progress,0));transform-origin:top}
+.approach-foot{position:absolute;z-index:2;inset:auto max(3.3vw,16px) max(15px,env(safe-area-inset-bottom));display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:end;gap:12px;color:#f2f7ef}
+.approach-credit{color:#d7e7df;font-size:clamp(.72rem,1.15vw,.83rem);line-height:1.2}
+.visualization-credit{display:var(--vis-credit,inline)}.photo-credit{display:var(--photo-credit,none)}
+.approach-scroll{justify-self:center;display:inline-flex;gap:.75em;align-items:center;text-decoration:none;font-size:.78rem;font-weight:760;text-transform:uppercase;letter-spacing:.1em;min-height:42px;line-height:1.2;text-align:center}
+.approach-scroll svg{flex:none;opacity:.83}
+.approach-actions{display:flex;align-items:center;justify-content:flex-end;gap:8px;white-space:nowrap}
+.approach-actions a,.approach-actions button{display:inline-flex;align-items:center;min-height:42px;text-decoration:none;color:#f2f8ef;font-weight:680;font-size:.78rem;padding:5px 9px;border:1px solid #c3d4cb95;border-radius:50px;background:#102522a6;cursor:pointer}
+.approach-actions :hover{background:#264740}.approach-actions button[aria-pressed=true]{background:#e5efd0;color:#16332a}
+.approach:not(.is-flight) .approach-scroll,.approach:not(.is-flight) .approach-rail{display:none}
+.approach:not(.is-flight) .approach-actions{grid-column:3}
+header.bar{position:absolute;z-index:4;inset:0 0 auto;background:linear-gradient(#071921ec,#07192185);border-color:#34505e}
+@media(max-width:760px){
+ .approach.is-flight{height:326svh}
+ .shot-earth{--origin:52% 46%}
+ .shot-earth img{object-position:50% 50%}
+ .shot-river{background-image:url('media/amur-phone.webp');background-position:56% 53%}
+ .shot-canopy{background-image:url('media/canopy-phone.webp');background-position:53% 49%}
+ .approach-cover{inset:auto auto 25% 20px;max-width:calc(100% - 45px)}
+ .approach-cover h1{font-size:clamp(3.65rem,12.7vw,7rem)}
+ .approach-lines p{left:20px;bottom:24%;max-width:calc(100% - 48px)}
+ .approach-lines strong{font-size:clamp(2.9rem,10vw,5.4rem)}
+ .approach-foot{grid-template-columns:minmax(0,1fr) auto;gap:0 8px}
+ .approach-scroll{grid-row:1;grid-column:1/-1;justify-self:start;font-size:.68rem;letter-spacing:.08em;margin-bottom:3px}
+ .approach-credit,.approach-actions{grid-row:2}
+ .approach-actions{gap:6px}
+ .approach-actions a{font-size:.72rem;padding-inline:7px}
+ .approach-actions button{font-size:.72rem;padding-inline:7px}
+ .approach:not(.is-flight) .approach-actions{grid-column:2}
+ .approach-rail{top:28%;right:10px}
+ .approach-shade{background:linear-gradient(0deg,#051118f9,#05111888 30%,transparent 61%),linear-gradient(180deg,#06121764,transparent 29%)}
+}
+@media(max-height:430px){
+ .approach-stage{min-height:265px}
+ .approach-cover,.approach-lines p{bottom:24%}
+ .approach-cover h1{font-size:clamp(3rem,9.6vw,5.6rem)}
+ .approach-lines strong{font-size:clamp(2.4rem,8vw,4.5rem)}
+ .approach-location{margin-bottom:9px}
+}
+@media(max-width:650px) and (min-height:480px){
+ .shot-earth{background:#040b1c;--origin:51% 39%}
+ .shot-earth img{object-fit:contain;object-position:50% 24%;mask-image:linear-gradient(#000 61%,transparent 76%)}
+}

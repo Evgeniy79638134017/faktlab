@@ -1,0 +1,162 @@
+/* Standalone styles: only the assistant and its own launcher. */
+.park-agent-launch,
+.park-agent {
+  --pa-ink: #1b3027;
+  --pa-accent: #284f3c;
+  --pa-paper: #fcfbf5;
+  --pa-line: #c9d4c8;
+  --pa-focus: #0757a3;
+  font-family: system-ui, sans-serif;
+  font-size: 1rem;
+  line-height: 1.45;
+}
+.park-agent-launch[hidden],
+.park-agent:not([open]) { display: none !important; }
+.park-agent-launch {
+  position: fixed;
+  z-index: 80;
+  inset: auto max(1rem, env(safe-area-inset-right)) max(1rem, env(safe-area-inset-bottom)) auto;
+  min-height: 44px;
+  max-width: calc(100vw - 2rem);
+  padding: .55rem 1rem;
+  border: 1px solid #56735f;
+  border-radius: 2rem;
+  background: var(--pa-accent);
+  box-shadow: 0 4px 16px #14281e38;
+  color: #fff;
+  font-weight: 650;
+  cursor: pointer;
+}
+.park-agent {
+  position: fixed;
+  inset: auto max(1rem, env(safe-area-inset-right)) max(1rem, env(safe-area-inset-bottom)) auto;
+  box-sizing: border-box;
+  width: min(27rem, calc(100% - 2rem));
+  max-width: none;
+  max-height: calc(100vh - 2rem);
+  max-height: calc(100dvh - 2rem);
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--pa-line);
+  border-radius: 1.2rem;
+  background: var(--pa-paper);
+  color: var(--pa-ink);
+  box-shadow: 0 14px 56px #14281e50;
+}
+.park-agent::backdrop { background: #13271d4a; }
+.park-agent *,
+.park-agent *::before,
+.park-agent *::after { box-sizing: border-box; }
+.park-agent-shell {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  max-height: min(38rem, calc(100vh - 2rem));
+  max-height: min(38rem, calc(100dvh - 2rem));
+}
+.park-agent-head {
+  display: flex;
+  gap: .6rem;
+  align-items: center;
+  justify-content: space-between;
+  padding: .55rem .85rem .55rem 1rem;
+  border-bottom: 1px solid var(--pa-line);
+  background: #e7eee3;
+}
+.park-agent h2, .park-agent h3, .park-agent p { margin: 0; }
+.park-agent h2 { font: 700 1.15rem/1.2 system-ui, sans-serif; }
+.park-agent h3 { font: 700 1rem/1.3 system-ui, sans-serif; }
+.park-agent button {
+  appearance: none;
+  border: 1px solid var(--pa-line);
+  border-radius: .65rem;
+  background: #fff;
+  color: var(--pa-ink);
+  font: inherit;
+  cursor: pointer;
+}
+.park-agent .park-agent-close {
+  flex: 0 0 44px;
+  height: 44px;
+  padding: 0;
+  font-size: 1.65rem;
+  line-height: 1;
+}
+.park-agent-body {
+  min-height: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: .8rem 1rem;
+}
+.park-agent .park-agent-about { color: #344a3d; font-size: .94rem; }
+.park-agent-topics, .park-agent-links { display: flex; flex-wrap: wrap; gap: .35rem .45rem; }
+.park-agent-topics { margin: .65rem 0; }
+.park-agent .park-agent-topic { padding: .35rem .6rem; min-height: 44px; font-size: .88rem; }
+.park-agent button:hover { border-color: var(--pa-accent); }
+.park-agent-results { display: grid; gap: .6rem; }
+.park-agent-card {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  padding: .65rem .7rem .4rem;
+  border: 1px solid var(--pa-line);
+  border-radius: .7rem;
+  background: #f0f4eb;
+}
+.park-agent-card p { margin: .2rem 0 .1rem; font-size: .96rem; }
+.park-agent-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding-inline: .12rem;
+  color: #214e3d;
+  font-size: .9rem;
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
+.park-agent-form {
+  display: grid;
+  gap: .35rem;
+  min-width: 0;
+  padding: .7rem 1rem .8rem;
+  border-top: 1px solid var(--pa-line);
+  background: var(--pa-paper);
+}
+.park-agent-form label { font-size: .92rem; font-weight: 650; }
+.park-agent-entry { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .45rem; }
+.park-agent .park-agent-input {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  padding: .4rem .6rem;
+  border: 1px solid #879e8c;
+  border-radius: .65rem;
+  background: #fff;
+  color: var(--pa-ink);
+  font: 1rem system-ui, sans-serif;
+}
+.park-agent .park-agent-input::placeholder { color: #4f6658; }
+.park-agent .park-agent-submit {
+  min-height: 44px;
+  padding: .4rem .72rem;
+  border-color: var(--pa-accent);
+  background: var(--pa-accent);
+  color: #fff;
+  font-weight: 650;
+}
+.park-agent-privacy { color: #405549; font-size: .82rem; }
+.park-agent :focus-visible, .park-agent-launch:focus-visible {
+  outline: 3px solid var(--pa-focus);
+  outline-offset: 2px;
+}
+.park-agent-launch:focus-visible { outline-offset: 3px; }
+@media (max-width: 40rem) {
+  .park-agent {
+    inset: auto max(.5rem, env(safe-area-inset-right)) max(.5rem, env(safe-area-inset-bottom)) max(.5rem, env(safe-area-inset-left));
+    width: auto;
+    max-height: calc(100dvh - 1rem);
+  }
+  .park-agent-shell { max-height: min(34rem, calc(100dvh - 1rem)); }
+}
+@media (forced-colors: active) {
+  .park-agent, .park-agent-launch, .park-agent button { border: 1px solid ButtonText; }
+}

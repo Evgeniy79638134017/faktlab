@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="ru">
+<head>
+ <meta http-equiv="Content-Security-Policy" content="media-src 'none'; frame-src 'none'; object-src 'none'">
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <link rel="canonical" href="https://faktlab.ru/park/">
+ <meta name="description" content="Сенсорный парк «Я чувствую» в Благовещенске: ароматная клумба, тактильная дорожка, пруд и экскурсии для детей. Что посмотреть и как спланировать поездку.">
+ <meta name="theme-color" content="#08141d">
+ <title>Сенсорный парк «Я чувствую» в Благовещенске</title>
+ <link rel="icon" href="media/leaf.svg" type="image/svg+xml">
+ <link rel="stylesheet" href="motion.css">
+ <link rel="stylesheet" href="approach.css">
+ <link rel="stylesheet" href="discover.css">
+ <link rel="stylesheet" href="panorama.css">
+ <link rel="stylesheet" href="visit-plan.css">
+ <link rel="stylesheet" href="park-agent.css">
+ <link rel="stylesheet" href="park-interaction.css">
+ <link rel="stylesheet" href="quests.css">
+ <script src="approach.js" defer></script>
+ <script src="panorama.js" defer></script>
+ <script src="motion.js" defer></script>
+ <script src="visit-pdf-bootstrap.js" defer></script>
+ <script src="visit-plan.js" defer></script>
+ <script src="park-agent.js" defer></script>
+ <script src="park-interaction.js" defer></script>
+</head>
+<body>
+ <a class="skip" href="#walk">К прогулке</a>
+ <header class="bar">
+  <div class="bound top">
+   <a class="brand" href="index.html"><img src="media/leaf.svg" width="34" height="34" alt=""><span>Я чувствую</span></a>
+   <nav aria-label="Главная навигация">
+     <a href="#photos">Прогулка</a><a href="#quests">Квесты</a><a href="guide/index.html">Гид</a><a href="#plan" data-plan-source="nav">Спланировать визит</a>
+   </nav>
+  </div>
+ </header>
+ <main>
+  <section id="approach" class="approach" data-approach aria-labelledby="title">
+   <div class="approach-stage" data-approach-stage>
+    <picture class="approach-shot shot-earth">
+     <source media="(max-width: 650px) and (min-height: 480px)" srcset="media/orbit-phone.webp">
+     <img src="media/orbit-wide.webp" width="1440" height="960" alt="" fetchpriority="high">
+    </picture>
+    <div class="approach-shot shot-river" aria-hidden="true"></div>
+    <div class="approach-shot shot-canopy" aria-hidden="true"></div>
+    <div class="approach-shot shot-trail" aria-hidden="true"></div>
+    <div class="approach-air" aria-hidden="true"></div>
+    <div class="approach-shade" aria-hidden="true"></div>
+    <a class="approach-map" href="#chapters" data-open-map hidden>Главы</a>
+    <div class="approach-copy">
+     <div class="approach-cover">
+      <p class="approach-location">Благовещенск <span></span> Сенсорный парк</p>
+      <h1 id="title">Я чувствую</h1>
+      <p class="approach-sub">От орбиты до тропы</p>
+     </div>
+     <div class="approach-lines" aria-hidden="true">
+      <p data-approach-line="river"><small>02 / Над Амуром</small><strong>Вдоль большой реки</strong></p>
+      <p data-approach-line="canopy"><small>03 / Над кронами</small><strong>Ниже, к деревьям</strong></p>
+      <p data-approach-line="trail"><small>04 / На тропе</small><strong>А здесь можно замедлиться</strong></p>
+     </div>
+    </div>
+    <div class="approach-rail" aria-hidden="true"><span data-approach-index>01</span><i></i><span>04</span></div>
+    <div class="approach-foot">
+     <div class="approach-credit"><span class="visualization-credit">Художественная визуализация</span><span class="photo-credit" aria-hidden="true">Летняя обработка фото парка</span></div>
+     <div class="approach-scroll" aria-hidden="true"><span data-approach-cue>Листайте, чтобы приблизиться</span> <svg viewBox="0 0 20 24" width="18" height="22"><path d="M10 2v18m-5-5 5 6 5-6" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></div>
+     <div class="approach-actions"><a class="begin-plan" href="#plan" data-plan-source="intro">Спланировать визит</a><a href="#walk" class="sr-only">Сразу к прогулке</a><button type="button" data-motion-toggle aria-pressed="false" hidden>Без движения</button></div>
+    </div>
+   </div>
+  </section>
+  <section class="discover" id="discover" aria-labelledby="discover-title">
+   <div class="bound">
+    <header class="discover-head">
+     <p class="tag">Что делать в парке</p>
+     <h2 id="discover-title">Понюхать шоколадную мяту. Услышать, как шуршат камни.</h2>
+     <p>У клумб знакомятся с ароматами растений, у пруда разглядывают кувшинки, а на экскурсии детям показывают, как растут травы и садовые культуры. Просто прийти погулять можно бесплатно.</p>
+    </header>
+    <div class="experience-grid">
+     <article class="experience" id="pond"><figure><img src="media/visit-pond.webp" width="900" height="600" loading="lazy" alt="Художественное изображение кувшинок у берега пруда"><figcaption>Визуализация</figcaption></figure><div class="experience-copy"><p class="eyebrow">Смотреть</p><h3>Кувшинки и редкие растения</h3><p>В пруду растут кувшинки. Среди посадок есть венерин башмачок, лилия Буша и прострел. Если едете за цветением, сначала узнайте, что распустилось.</p><a href="guide/articles/cvetenie-v-parke.html">Когда смотреть цветение</a></div></article>
+     <article class="experience" id="texture"><figure><img class="herbs-detail" src="media/people-herbs-detail.webp" width="900" height="600" loading="lazy" alt="Детские руки среди зелёных стеблей с сиреневыми цветами"><figcaption>Фото парка</figcaption></figure><div class="experience-copy"><p class="eyebrow">Трогать и нюхать</p><h3>Босиком и у ароматной клумбы</h3><p>Попробуйте отличить яблочную мяту от шоколадной. На месте спросите, какие листья можно потрогать и открыт ли участок для босых ног.</p><a href="guide/articles/sensornaya-klumba.html">Что можно потрогать и понюхать</a></div></article>
+     <article class="experience" id="tea"><figure><img src="media/visit-samovar.webp" width="900" height="600" loading="lazy" alt="Художественное изображение самовара и стакана травяного чая"><figcaption>Визуализация</figcaption></figure><div class="experience-copy"><p class="eyebrow">Попробовать</p><h3>Чай из самовара и ягоды в сезон</h3><p>После школьных экскурсий угощали чаем на травах из парка. Ягоды здесь можно было собирать самим или покупать собранные. Чаепитие, сроки сбора и условия лучше уточнить отдельно.</p><a href="guide/articles/chay-iz-samovara.html">Как устроено чаепитие</a></div></article>
+    </div>
+    <div class="experience-paths" id="formats">
+     <article><figure><img src="media/people-trail-family.webp" width="1200" height="800" loading="lazy" alt="Женщина и ребёнок идут по гравийной тропе среди зелёных деревьев"><figcaption>Визуализация семейной прогулки</figcaption></figure><div class="path-copy"><p class="eyebrow">Семьёй</p><h3>Прогулка без спешки</h3><p>Начните с клумб и пруда. Возьмите термос и оставьте время просто посидеть. Для семейной зоны с беседкой нужна отдельная бронь.</p><a href="#plan" data-plan-kind="walk" data-plan-source="family-card">Собрать план семейной прогулки</a></div></article>
+     <article id="booking"><figure><img src="media/people-planting-hands.webp" width="1080" height="720" loading="lazy" alt="Люди ухаживают за растениями в горшках, на переднем плане видны папоротники"><figcaption>Работа с посадками · фото парка</figcaption></figure><div class="path-copy"><p class="eyebrow">Классом или группой</p><h3>Экскурсия по записи</h3><p>Для школьников есть темы о редких растениях, ароматных травах и хвойных. Выберите, что интересно вашей группе, и предложите дату.</p><a href="#plan" data-plan-kind="tour" data-plan-source="tour-card">Подобрать экскурсию</a></div></article>
+    </div>
+    <div class="experience-links" id="sources"><a class="cta" href="#photos">Пройти летнюю главу</a><a class="text-action" href="guide/index.html">Открыть гид по парку</a><a class="text-action" href="https://gtrkamur.ru/news/2026/10/20/555407">Репортаж ГТРК «Амур» о парке</a></div>
+    <section class="bloom-photos" id="bloom-photos" aria-labelledby="bloom-title">
+     <div class="bloom-head"><div><p class="eyebrow">Фото парка</p><h3 id="bloom-title">Цветение крупным планом</h3></div><a href="guide/articles/cvetenie-v-parke.html">Когда приезжать за цветением</a></div>
+     <div class="bloom-grid">
+      <img src="media/bloom-14.webp" width="540" height="720" alt="Жёлтые и бордовые тюльпаны" loading="lazy">
+      <img src="media/bloom-lilac-herbs.webp" width="540" height="720" alt="Мелкие сиреневые соцветия на зелёных стеблях" loading="lazy">
+      <img src="media/bloom-07.webp" width="540" height="720" alt="Оранжевые лилейники с длинными зелёными листьями" loading="lazy">
+      <img src="media/bloom-purple-irises.webp" width="540" height="720" alt="Тёмно-фиолетовые ирисы на клумбе" loading="lazy">
+     </div>
+     <p>Перед поездкой уточните у парка, что сейчас цветёт.</p>
+    </section>
+   </div>
+  </section>
+  <section class="pan-story" id="photos" data-pan aria-labelledby="pan-title">
+   <span id="summer" class="pan-alias" aria-hidden="true"></span>
+   <div class="pan-window" data-pan-window>
+    <header class="pan-header bound">
+     <div><p class="pan-kicker">Пять кадров · летняя глава</p><h2 id="pan-title" tabindex="-1">Под кронами</h2><p class="pan-credit">Летняя обработка фотографий парка</p></div>
+     <div class="pan-top-actions"><a href="#walk" data-pan-skip>К следующей главе</a><button type="button" data-motion-toggle aria-pressed="false" hidden>Без движения</button></div>
+    </header>
+    <div class="pan-crop" data-pan-crop>
+     <div class="pan-track" data-pan-track>
+      <figure class="pan-panel" id="summer-05" style="--frame:53% 53%"><img src="media/park-summer-05.webp" width="720" height="960" alt="Тропа с гравием, молодые деревья и деревянная скамья" decoding="async"><figcaption><span>01</span><strong>Среди деревьев</strong></figcaption></figure>
+      <figure class="pan-panel" id="summer-04" style="--frame:52% 60%"><img src="media/park-summer-04.webp" width="720" height="960" alt="Арки над тропой рядом с молодыми посадками" decoding="async"><figcaption><span>02</span><strong>Под арками</strong></figcaption></figure>
+      <figure class="pan-panel" id="summer-01" style="--frame:50% 41%"><img src="media/park-summer-01.webp" width="720" height="960" alt="Крытая площадка за открытым участком парка" decoding="async"><figcaption><span>03</span><strong>Крытая площадка</strong></figcaption></figure>
+      <figure class="pan-panel" id="summer-02" style="--frame:52% 61%"><img src="media/park-summer-02.webp" width="720" height="960" alt="Деревянная скамья, клумбы и садовые конструкции" decoding="async"><figcaption><span>04</span><strong>У клумб</strong></figcaption></figure>
+      <figure class="pan-panel" id="summer-03" style="--frame:48% 49%"><img src="media/park-summer-03.webp" width="720" height="960" alt="Открытая часть парка с гравийной тропой и арками" decoding="async"><figcaption><span>05</span><strong>На открытом участке</strong></figcaption></figure>
+     </div>
+    </div>
+    <div class="pan-footer bound" data-pan-tools hidden>
+     <div class="pan-meter"><span data-pan-count>01 / 05</span><progress max="100" value="0" aria-label="Прогресс летней главы"></progress></div>
+     <p class="pan-hint">Листайте вниз <span aria-hidden="true">↘</span></p>
+     <nav class="pan-controls" aria-label="Кадры летней главы">
+      <button type="button" data-pan-prev aria-label="Предыдущий кадр">←</button><button type="button" data-pan-next aria-label="Следующий кадр">→</button>
+     </nav>
+    </div>
+   </div>
+  </section>
+  <section id="walk" class="walk" data-walk aria-label="История прогулки">
+   <div class="motion-stage" data-stage hidden aria-hidden="true">
+    <div class="scenes">
+      <div class="scene" data-scene="0" style="--pic:url('media/park-summer-05.webp');--pic-small:url('media/park-summer-05.webp');--point:50% 56%"></div>
+     <div class="scene scene-detail" data-scene="1" style="--pic:url('media/garden-detail.webp');--pic-small:url('media/garden-detail-mobile.webp');--point:69% 62%"></div>
+      <div class="scene scene-pan" data-scene="2" style="--pic:url('media/park-summer-04.webp');--pic-small:url('media/park-summer-04.webp');--point:56% 56%"></div>
+      <div class="scene" data-scene="3" style="--pic:url('media/park-summer-02.webp');--pic-small:url('media/park-summer-02.webp');--point:54% 71%"></div>
+    </div>
+    <div class="air"></div><div class="stage-shade"></div>
+   </div>
+   <div class="steps" data-steps>
+    <article class="beat" id="trees" data-beat>
+      <figure class="step-image"><img src="media/park-summer-05.webp" width="720" height="960" alt="Гравийная дорожка в парке между деревьями, справа скамья" loading="lazy"><figcaption>Летняя обработка фото парка</figcaption></figure>
+     <div class="step-shell"><div class="caption">
+      <p class="step-label"><span>Деревья</span><span>Летняя обработка фото парка</span></p>
+      <h2>Увидеть дорожку</h2>
+      <p>Тропа уходит между стволами. Свет ложится на гальку, а вдоль дорожки видно, как меняются посадки.</p>
+     </div></div>
+    </article>
+    <article class="beat" id="detail" data-beat>
+     <figure class="step-image"><img src="media/garden-detail-mobile.webp" width="770" height="514" alt="Визуализация: крупный план листьев у дорожки" loading="lazy"><figcaption>Визуализация</figcaption></figure>
+     <div class="step-shell"><div class="caption">
+      <p class="step-label"><span>Листья</span><span>Визуализация</span></p>
+      <h2>Рассмотреть вблизи</h2>
+      <p>Рассмотрите, как свет ложится на листья. В парке можно знакомиться с фактурами растений там, где это разрешено.</p>
+     </div></div>
+    </article>
+    <article class="beat beat-right" id="paths" data-beat>
+      <figure class="step-image"><img src="media/park-summer-04.webp" width="720" height="960" alt="Дорожки, клумбы и арки в парке" loading="lazy"><figcaption>Летняя обработка фото парка</figcaption></figure>
+     <div class="step-shell"><div class="caption">
+      <p class="step-label"><span>Пространство</span><span>Летняя обработка фото парка</span></p>
+      <h2>Посмотреть по сторонам</h2>
+      <p>В парке есть и открытые участки с клумбами и арками. На экскурсиях знакомятся с растениями Приамурья.</p>
+     </div></div>
+    </article>
+    <article class="beat" id="pause" data-beat>
+      <figure class="step-image"><img src="media/park-summer-02.webp" width="720" height="960" alt="Деревянная скамья возле посадок и дорожки" loading="lazy"><figcaption>Летняя обработка фото парка</figcaption></figure>
+     <div class="step-shell"><div class="caption">
+      <p class="step-label"><span>Пауза</span><span>Летняя обработка фото парка</span></p>
+      <h2>Посидеть без спешки</h2>
+      <p>На территории есть места для отдыха и пикника. Для самостоятельной прогулки не нужно покупать экскурсию.</p>
+      <a class="caption-link" href="#plan" data-plan-source="trail">Спланировать свой визит</a>
+     </div></div>
+    </article>
+   </div>
+  </section>
+  <aside class="trail-progress" data-progress hidden aria-label="Глава прогулки">
+   <span data-count>01 / 04</span><progress max="100" value="0" aria-label="Прогресс цифровой прогулки"></progress>
+  </aside>
+  <nav class="trail-tools" data-trail-tools hidden aria-label="Управление прогулкой">
+   <a href="#chapters" data-open-map>Главы</a><button type="button" data-motion-toggle aria-pressed="false">Без движения</button>
+  </nav>
+  <section id="chapters" class="section chapters" aria-labelledby="chapters-title">
+   <div class="bound chapters-grid">
+    <div><p class="tag">Выбор главы</p><h2 id="chapters-title">Какая сцена вам ближе?</h2><p>Это навигация по демонстрации, а не схема территории.</p></div>
+    <ol><li><a href="#trees">Дорожка среди деревьев</a></li><li><a href="#detail">Листья вблизи</a></li><li><a href="#paths">Клумбы и арки</a></li><li><a href="#pause">Место для паузы</a></li></ol>
+   </div>
+  </section>
+<section id="quests" class="quests" aria-labelledby="quests-title">
+  <div class="quests-inner">
+    <div class="quests-hero">
+    <header class="quests-head">
+      <p class="quests-kicker">Семейные квесты</p>
+      <h2 id="quests-title">Природные детективы</h2>
+      <p id="quests-note">Эко-квесты для семейной прогулки: ищите улики по запаху, звуку и на ощупь. Выберите сценарий, а парк подскажет, сможет ли провести его в день вашего визита.</p>
+    </header>
+    <figure class="quests-hero-visual">
+      <picture><source media="(max-width:660px)" srcset="media/quests-nature-detectives-mobile.webp">
+        <img src="media/quests-nature-detectives.webp" width="1260" height="840" loading="lazy" decoding="async" alt="Гид и дети на лесной тропе рассматривают карту и карточки с природными уликами">
+      </picture>
+      <figcaption>Иллюстрация к семейным квестам</figcaption>
+    </figure>
+    </div>
+
+    <div class="quests-grid">
+      <article class="quests-card" aria-labelledby="quest-aroma-title">
+        <figure class="quests-photo quests-photo--aroma">
+          <img src="media/people-herbs-detail.webp" width="900" height="600" loading="lazy" decoding="async" alt="Детские руки среди зелёных стеблей с сиреневыми цветами">
+          <figcaption>Фото парка</figcaption>
+        </figure>
+        <div class="quests-copy">
+          <p class="quests-meta"><span>Запахи</span><span>Ориентир: 35–45 минут</span></p>
+          <h3 id="quest-aroma-title">Бюро пропавших запахов</h3>
+          <p class="quests-lead">Найдите отличия между ароматами и объясните, какая улика помогла вам их узнать.</p>
+          <details class="quests-details">
+            <summary>Как проходит квест</summary>
+            <div class="quests-details-copy">
+              <p>Семья сравнивает два аромата и рисунки листьев. В финале команда подбирает подписи к пронумерованным образцам.</p>
+              <p>Можно не нюхать и собирать улики по рисункам и подсказкам семьи. Растения не срывают и не пробуют на вкус.</p>
+            </div>
+          </details>
+          <a class="quests-cta" href="#plan" data-plan-source="quest-card" data-plan-kind="tour" data-plan-quest="aroma" aria-label="Добавить в план: Бюро пропавших запахов" aria-describedby="quests-note">Добавить в план</a>
+        </div>
+      </article>
+
+      <article class="quests-card" aria-labelledby="quest-sound-title">
+        <figure class="quests-photo quests-photo--sound">
+          <img src="media/park-summer-05.webp" width="720" height="960" loading="lazy" decoding="async" alt="Гравийная дорожка между деревьями, рядом деревянная скамья">
+          <figcaption>Летняя обработка фото парка</figcaption>
+        </figure>
+        <div class="quests-copy">
+          <p class="quests-meta"><span>Звуки</span><span>Ориентир: 25–35 минут</span></p>
+          <h3 id="quest-sound-title">Тайное радио парка</h3>
+          <p class="quests-lead">Прислушайтесь к шагам и шорохам, а потом отметьте на карте, откуда они доносились.</p>
+          <details class="quests-details">
+            <summary>Как проходит квест</summary>
+            <div class="quests-details-copy">
+              <p>На трёх остановках семья собирает звуковую карту. В финале один участник тихо воспроизводит звук, а остальные угадывают, к какой остановке он относится.</p>
+              <p>У пруда слушают с дорожки. Если ребёнку не хочется прислушиваться, он может вести карту по подсказкам семьи. Запись на телефон не нужна.</p>
+            </div>
+          </details>
+          <a class="quests-cta" href="#plan" data-plan-source="quest-card" data-plan-kind="tour" data-plan-quest="sound" aria-label="Добавить в план: Тайное радио парка" aria-describedby="quests-note">Добавить в план</a>
+        </div>
+      </article>
+
+      <article class="quests-card" aria-labelledby="quest-texture-title">
+        <figure class="quests-photo">
+          <img src="media/visit-texture.webp" width="900" height="600" loading="lazy" decoding="async" alt="Тактильная дорожка с участками из разных материалов">
+          <figcaption>Визуализация тактильной дорожки</figcaption>
+        </figure>
+        <div class="quests-copy">
+          <p class="quests-meta"><span>Фактуры</span><span>Ориентир: 25–35 минут</span></p>
+          <h3 id="quest-texture-title">Шифр босоногой тропы</h3>
+          <p class="quests-lead">Подберите знак для каждой фактуры и сложите свой шифр из кругов, волн и других значков.</p>
+          <details class="quests-details">
+            <summary>Как проходит квест</summary>
+            <div class="quests-details-copy">
+              <p>Семья сравнивает поверхности, которые показывает ведущий. В финале можно на ощупь узнать подготовленный образец из мешочка и подобрать к нему знак.</p>
+              <p>Разуваться не обязательно. Если участок мокрый или закрыт, задание можно предложить с образцами для рук, без выхода на тактильную дорожку.</p>
+            </div>
+          </details>
+          <a class="quests-cta" href="#plan" data-plan-source="quest-card" data-plan-kind="tour" data-plan-quest="texture" aria-label="Добавить в план: Шифр босоногой тропы" aria-describedby="quests-note">Добавить в план</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+  <section id="plan" class="section plan" aria-labelledby="plan-title">
+   <div class="bound">
+    <header class="plan-head"><p class="tag">Спланировать визит</p><h2 id="plan-title">Как вы хотите провести день в парке?</h2><p>Выберите формат, число гостей и то, что хочется попробовать. Скачайте свой план в PDF: как провести время, за что платить и что взять с собой.</p></header>
+    <noscript><p>Для планировщика нужен JavaScript. <a href="#visit">Посмотреть условия визита</a> можно и без него.</p></noscript>
+    <form id="visit-plan" hidden novalidate>
+     <div class="plan-layout">
+      <div class="plan-options">
+       <fieldset><legend>1. Выберите формат</legend><div class="plan-choices">
+        <label><input type="radio" name="kind" value="walk" checked><span><strong>Свободная прогулка</strong><small>Бесплатно, без записи</small></span></label>
+        <label><input type="radio" name="kind" value="tour"><span><strong>Экскурсия или занятие</strong><small>Для семьи, класса или группы</small></span></label>
+        <label><input type="radio" name="kind" value="family"><span><strong>Семейная зона</strong><small>Беседка по предварительной записи</small></span></label>
+        <label><input type="radio" name="kind" value="event"><span><strong>Встреча на природе</strong><small>Крытая площадка для группы</small></span></label>
+       </div></fieldset>
+       <fieldset><legend>2. Сколько вас?</legend><div class="plan-numbers">
+        <label>Всего гостей<input name="guests" type="number" min="1" max="120" step="1" value="2" inputmode="numeric" required></label>
+        <label>Из них детей<input name="children" type="number" min="0" max="120" step="1" value="0" inputmode="numeric" required></label>
+        <label>Когда хотите приехать <small>необязательно</small><input name="visit_date" type="date"></label>
+       </div><p class="plan-count-error" data-count-error hidden></p></fieldset>
+       <fieldset><legend>3. Что хочется попробовать?</legend><p class="plan-help">Можно выбрать несколько вариантов.</p><div class="plan-tags">
+        <label><input type="checkbox" name="interest" value="aromas"><span>Ароматная клумба</span></label>
+        <label><input type="checkbox" name="interest" value="barefoot"><span>Тактильная дорожка</span></label>
+        <label><input type="checkbox" name="interest" value="bloom"><span>Пруд и цветение</span></label>
+        <label><input type="checkbox" name="interest" value="tea"><span>Чаепитие</span></label>
+        <label><input type="checkbox" name="interest" value="berries"><span>Ягоды в сезон</span></label>
+        <label><input type="checkbox" name="interest" value="lesson"><span>Занятие для детей</span></label>
+       </div></fieldset>
+       <fieldset class="plan-quest-picker"><legend>4. Добавить семейный квест <small>необязательно</small></legend>
+        <label><span>Какой квест хочется попробовать?</span><select name="quest">
+         <option value="">Без квеста</option><option value="aroma">Бюро пропавших запахов</option>
+         <option value="sound">Тайное радио парка</option><option value="texture">Шифр босоногой тропы</option>
+        </select></label>
+        <p class="plan-help">Дату и возможность провести квест подтверждает парк.</p>
+       </fieldset>
+      </div>
+      <div class="plan-result" id="plan-result" aria-live="polite">
+       <p class="plan-result-label">Ваш план визита</p>
+       <h3 data-plan-result-title>Свободная прогулка</h3>
+       <p class="plan-size" data-plan-size>2 гостя</p>
+       <p data-plan-cost>Вход бесплатный, записываться не нужно.</p>
+       <p data-plan-quest-summary hidden></p>
+       <ul data-plan-tips></ul>
+       <div class="plan-result-actions">
+        <button class="plan-primary" type="button" data-download-plan>Скачать мой план · PDF</button>
+        <p class="plan-pdf-note">Без телефона. Можно сохранить и переслать тем, кто поедет с вами.</p>
+        <p id="plan-download-status" role="status" hidden></p>
+        <a href="#visit" data-plan-visit>Как добраться</a>
+        <a class="plan-alternate" href="tel:+79145539900" data-visit-phone hidden>Позвонить в парк</a>
+        <a href="#photos" data-plan-walk>Посмотреть прогулку</a>
+        <button class="plan-alternate" type="button" data-open-park-agent>Задать вопрос о парке</button>
+       </div>
+      </div>
+     </div>
+    </form>
+   </div>
+  </section>
+  <section id="visit" class="section visit" aria-labelledby="visit-title"><div class="bound visit-grid">
+   <div><p class="tag">Перед поездкой</p><h2 id="visit-title">Приехать в парк</h2><p>Сенсорный парк «Я чувствую» находится в Благовещенске, на улице Нагорной. Парк работает сезонно. Вход для самостоятельных прогулок бесплатный, экскурсии и мастер-классы проводят по записи.</p><a class="cta" href="https://2gis.ru/blagoveshensk/geo/70000001044241762">Карточка парка в 2ГИС</a><p class="visit-more">Телефон парка: <a href="tel:+79145539900">+7 (914) 553-99-00</a></p><p class="visit-more"><a href="#plan" data-plan-source="visit">Собрать свой план визита</a> · <a href="guide/index.html#before">График, вход и дорога</a></p></div>
+   <div class="visit-note"><h3>Что уточнить перед выездом</h3><p>Позвоните в парк и уточните, открыт ли он в день вашего визита. Попросите метку гостевого входа: карточка в 2ГИС показывает ориентир, а не точку въезда.</p><button class="plan-secondary" type="button" data-open-park-agent>Спросить помощника парка</button></div>
+  </div></section>
+ </main>
+ <footer class="bar foot"><div class="bound top"><span>Сенсорный парк «Я чувствую»</span><a href="#approach">К началу</a></div></footer>
+ <dialog class="chapter-dialog" data-map-dialog aria-labelledby="dialog-title">
+  <div class="chapter-head"><h2 id="dialog-title">Главы прогулки</h2><button type="button" data-close-map>Закрыть</button></div>
+  <p>Выбор сцены, не карта территории.</p>
+  <div class="diagram">
+   <svg viewBox="0 0 410 250" aria-label="Условная схема глав" xmlns="http://www.w3.org/2000/svg">
+    <g class="diagram-contours" aria-hidden="true">
+     <path d="M-20 188C66 155 92 233 190 212S325 115 425 142M-24 162C62 123 120 209 191 184S348 96 430 110M-20 136C58 98 116 176 182 154S340 60 430 86M-20 106C58 56 109 147 181 125S329 43 430 59M-14 81C62 38 103 108 179 96S330 24 431 36M-14 57C71 20 124 74 184 65S325 7 425 17"/>
+     <path class="diagram-track" d="M60 170Q126 185 151 119T247 117T344 61"/>
+    </g>
+    <a href="#trees" aria-label="Глава 1: Дорожка"><circle cx="60" cy="170" r="19"/><text x="60" y="175">1</text></a>
+    <a href="#detail" aria-label="Глава 2: Листья"><circle cx="151" cy="119" r="19"/><text x="151" y="124">2</text></a>
+    <a href="#paths" aria-label="Глава 3: Клумбы"><circle cx="247" cy="117" r="19"/><text x="247" y="122">3</text></a>
+    <a href="#pause" aria-label="Глава 4: Пауза"><circle cx="344" cy="61" r="19"/><text x="344" y="66">4</text></a>
+   </svg>
+   <ol><li><a href="#trees">Дорожка среди деревьев</a></li><li><a href="#detail">Листья вблизи</a></li><li><a href="#paths">Клумбы и арки</a></li><li><a href="#pause">Место для паузы</a></li></ol>
+  </div>
+ </dialog>
+</body>
+</html>
