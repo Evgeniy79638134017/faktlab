@@ -309,7 +309,7 @@
     t += 8;
     action(three, t, "Позвонить в парк", PHONE, TEL);
     t += 46;
-    action(three, t, "Благовещенск, улица Нагорная", "Открыть карточку парка в 2ГИС", MAP);
+    action(three, t, "Благовещенск, улица Нагорная", "Ориентир в 2ГИС · питомник «Я чувствую»", MAP);
     t += 51;
 
     const side = 92, codeX = M + 3, codeTop = t + 3;
@@ -321,10 +321,15 @@
       width: fit.width, height: fit.height,
     });
     link(three, MAP, M, t, side + 6, side + 6);
-    text(three, "QR-код ведёт в 2ГИС", t + 18,
+    text(three, "QR-код: ориентир в 2ГИС", t + 18,
       { x: M + side + 18, w: C - side - 18, size: 12, color: pine });
-    text(three, "Для навигатора используйте метку гостевого входа, которую даст парк.", t + 39,
+    text(three, "На карте отмечен питомник. Точку входа в парк подскажут по телефону.", t + 39,
       { x: M + side + 18, w: C - side - 18, size: 10, color: muted });
+
+    const rideX = M + side + 18, rideTop = t + 68, rideW = C - side - 18;
+    const rideEnd = text(three, "Автобус № 16с: маршрут и сезонные рейсы", rideTop, { x: rideX, w: rideW, size: 10.2, color: pine });
+    rect(three, rideX, rideEnd - 1, width("Автобус № 16с: маршрут и сезонные рейсы", 10.2), 0.6, pine);
+    link(three, "https://faktlab.ru/park/guide/articles/na-avtobuse.html", rideX, rideTop, rideW, rideEnd - rideTop);
 
     [one, two, three].forEach((page, index) => footer(page, index + 1));
     const bytes = await pdf.save();

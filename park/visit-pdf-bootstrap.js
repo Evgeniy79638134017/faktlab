@@ -17,7 +17,7 @@
     loading = Promise.all([
      window.PDFLib ? null : include("vendor/pdf-lib.min.js"),
      window.fontkit ? null : include("vendor/fontkit.umd.min.js"),
-    ]).then(() => window.ParkPdf ? null : include("visit-pdf-browser.js"))
+    ]).then(() => window.ParkPdf ? null : include("visit-pdf-browser.js?v=transit-1"))
       .catch(e => { loading = null; throw e; });
    }
    await loading;
