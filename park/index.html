@@ -27,11 +27,11 @@
 </head>
 <body>
  <a class="skip" href="#walk">К прогулке</a>
- <header class="bar">
+ <header class="bar park-topbar">
   <div class="bound top">
    <a class="brand" href="index.html"><img src="media/leaf.svg" width="34" height="34" alt=""><span>Я чувствую</span></a>
    <nav aria-label="Главная навигация">
-     <a href="#photos">Прогулка</a><a href="#quests">Квесты</a><a href="guide/index.html">Гид</a><a href="#plan" data-plan-source="nav">Спланировать визит</a>
+     <a href="#photos">Прогулка</a><a href="#quests">Квесты</a><a class="guide-pill" href="guide/" aria-label="Все 30 статей гида">30 статей</a><a href="#plan" data-plan-source="nav">План визита</a>
    </nav>
   </div>
  </header>
@@ -84,7 +84,7 @@
      <article><figure><img src="media/people-trail-family.webp" width="1200" height="800" loading="lazy" alt="Женщина и ребёнок идут по гравийной тропе среди зелёных деревьев"><figcaption>Визуализация семейной прогулки</figcaption></figure><div class="path-copy"><p class="eyebrow">Семьёй</p><h3>Прогулка без спешки</h3><p>Начните с клумб и пруда. Возьмите термос и оставьте время просто посидеть. Для семейной зоны с беседкой нужна отдельная бронь.</p><a href="#plan" data-plan-kind="walk" data-plan-source="family-card">Собрать план семейной прогулки</a></div></article>
      <article id="booking"><figure><img src="media/people-planting-hands.webp" width="1080" height="720" loading="lazy" alt="Люди ухаживают за растениями в горшках, на переднем плане видны папоротники"><figcaption>Работа с посадками · фото парка</figcaption></figure><div class="path-copy"><p class="eyebrow">Классом или группой</p><h3>Экскурсия по записи</h3><p>Для школьников есть темы о редких растениях, ароматных травах и хвойных. Выберите, что интересно вашей группе, и предложите дату.</p><a href="#plan" data-plan-kind="tour" data-plan-source="tour-card">Подобрать экскурсию</a></div></article>
     </div>
-    <div class="experience-links" id="sources"><a class="cta" href="#photos">Пройти летнюю главу</a><a class="text-action" href="guide/index.html">Открыть гид по парку</a><a class="text-action" href="https://gtrkamur.ru/news/2026/10/20/555407">Репортаж ГТРК «Амур» о парке</a></div>
+    <div class="experience-links" id="sources"><a class="cta" href="#photos">Пройти летнюю главу</a><a class="text-action park-guide-action" href="guide/">Все 30 статей</a><a class="text-action" href="https://gtrkamur.ru/news/2026/10/20/555407">Репортаж ГТРК «Амур» о парке</a></div>
     <section class="bloom-photos" id="bloom-photos" aria-labelledby="bloom-title">
      <div class="bloom-head"><div><p class="eyebrow">Фото парка</p><h3 id="bloom-title">Цветение крупным планом</h3></div><a href="guide/articles/cvetenie-v-parke.html">Когда приезжать за цветением</a></div>
      <div class="bloom-grid">
@@ -316,10 +316,10 @@
   </section>
   <section id="visit" class="section visit" aria-labelledby="visit-title"><div class="bound visit-grid">
    <div><p class="tag">Перед поездкой</p><h2 id="visit-title">Приехать в парк</h2><p>Сенсорный парк «Я чувствую» находится в Благовещенске, на улице Нагорной. Парк работает сезонно. Вход для самостоятельных прогулок бесплатный, экскурсии и мастер-классы проводят по записи.</p><a class="cta" href="https://2gis.ru/blagoveshensk/geo/70000001044241762">Карточка парка в 2ГИС</a><p class="visit-more">Телефон парка: <a href="tel:+79145539900">+7 (914) 553-99-00</a></p><p class="visit-more"><a href="#plan" data-plan-source="visit">Собрать свой план визита</a> · <a href="guide/index.html#before">График, вход и дорога</a></p></div>
-   <div class="visit-note"><h3>Что уточнить перед выездом</h3><p>Позвоните в парк и уточните, открыт ли он в день вашего визита. Попросите метку гостевого входа: карточка в 2ГИС показывает ориентир, а не точку въезда.</p><button class="plan-secondary" type="button" data-open-park-agent>Спросить помощника парка</button></div>
+   <div class="visit-note"><h3>Что уточнить перед выездом</h3><p>В сезон парк открыт со вторника по субботу, с 9:00 до 18:00. Последнее число каждого месяца — санитарный день.</p><p>Позвоните в парк и уточните, открыт ли он в день вашего визита. Попросите метку гостевого входа: карточка в 2ГИС показывает ориентир, а не точку въезда.</p><button class="plan-secondary" type="button" data-open-park-agent>Спросить помощника парка</button></div>
   </div></section>
  </main>
- <footer class="bar foot"><div class="bound top"><span>Сенсорный парк «Я чувствую»</span><a href="#approach">К началу</a></div></footer>
+ <footer class="bar foot"><div class="bound top"><span>Сенсорный парк «Я чувствую»</span><div class="park-footer-links"><a href="guide/">Все 30 статей</a><a href="#approach">К началу</a></div></div></footer>
  <dialog class="chapter-dialog" data-map-dialog aria-labelledby="dialog-title">
   <div class="chapter-head"><h2 id="dialog-title">Главы прогулки</h2><button type="button" data-close-map>Закрыть</button></div>
   <p>Выбор сцены, не карта территории.</p>

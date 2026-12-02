@@ -93,3 +93,18 @@ button{font:inherit}[hidden]{display:none!important}a:focus-visible,button:focus
  .scroll-cue{letter-spacing:.02em}.intro-credit{inset:auto 13px 12px}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:0.01ms!important;transition-duration:0.01ms!important}}
+/* park-guide-discovery-v2 */
+.park-topbar .guide-pill{background:#dce9a5;color:#173128;border:1px solid #dce9a5;border-radius:999px;padding:.5rem .76rem;text-decoration:none;font-weight:780}
+.park-topbar .guide-pill:hover{background:#f0f6ce;color:#173128}
+.park-footer-links{display:flex;gap:.6rem 1rem;flex-wrap:wrap}
+.park-guide-action{display:inline-flex;align-items:center;min-height:44px}
+.visit-note .plan-secondary{background:#305345;color:#f5fff1;border-color:#8ab39c}
+.visit-note .plan-secondary:hover,.visit-note .plan-secondary:focus-visible{background:#dce9a5;color:#173128;border-color:#dce9a5}
+@media(max-width:600px){
+  .park-topbar .top{display:grid;grid-template-columns:minmax(0,1fr);gap:.2rem;min-height:0;height:auto;padding-block:.42rem}
+  .park-topbar .brand{width:fit-content;min-height:36px}
+  .park-topbar .brand img{width:29px;height:29px}
+  .park-topbar nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));justify-content:stretch;width:100%;gap:4px}
+  .park-topbar nav a,.park-topbar nav .guide-pill{display:flex;min-height:44px;align-items:center;justify-content:center;text-align:center;font-size:.86rem;padding:.24rem .18rem;line-height:1.18}
+  .foot .top{flex-wrap:wrap;padding-block:.65rem}
+}

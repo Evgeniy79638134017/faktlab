@@ -200,3 +200,20 @@ button { cursor: pointer; }
 .article-cta p{color:var(--muted);font-size:.91rem;margin-bottom:.36rem}
 .article-cta a{display:inline-flex;align-items:center;min-height:44px;gap:10px;padding:.52rem .9rem;border-radius:.7rem;background:var(--pine);color:#f5faf0;text-decoration:none;font-weight:700;font-size:1rem}
 .article-cta a:hover{background:#26533d}.article-cta a span{font-size:1.19em}
+/* park-guide-discovery-v2 */
+.guide-topics{margin-top:.6rem}
+.guide-topics summary{min-height:44px;display:list-item;padding:.62rem .15rem;cursor:pointer;font-weight:700;color:var(--pine)}
+.guide-topics summary:focus-visible{outline:2px solid var(--pine);outline-offset:3px}
+.guide-topics .topic-filter{margin:.1rem 0 .55rem}
+.guide-shell #question-list + .preview-note{margin-top:2rem}
+@media(max-width:33rem){
+ .guide-shell{padding-top:1rem}
+ .guide-shell .filters{margin-top:.25rem;margin-bottom:1.25rem}
+ .guide-index .hero-copy{padding:1.2rem 0 1.45rem}
+ .guide-index .hero h1{font-size:clamp(2.1rem,10vw,3rem)}
+ .guide-index .hero-intro{font-size:1rem}
+ .guide-index .hero .eyebrow{margin-bottom:.35rem}
+ .guide-index .question-card{display:flex;flex-direction:column}
+ .guide-index .question-card h3{order:-1;margin-bottom:.65rem}
+ .guide-index .card-art{margin:0 -1.05rem .45rem;aspect-ratio:16/9}
+}

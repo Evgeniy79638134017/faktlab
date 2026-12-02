@@ -10,7 +10,7 @@
   <link rel="stylesheet" href="guide.css">
   <script src="guide.js" defer></script>
 </head>
-<body>
+<body class="guide-index">
   <a class="skip-link" href="index.html#content">К содержанию</a>
   <header class="site-head">
     <div class="shell head-inner">
@@ -25,9 +25,9 @@
     <section class="hero">
       <div class="shell hero-inner">
         <div class="hero-copy">
-          <p class="eyebrow">Сенсорный парк · Благовещенск</p>
+          <p class="eyebrow">30 статей · Благовещенск</p>
           <h1>Гид по парку</h1>
-          <p class="hero-intro">Как найти вход, что посмотреть на прогулке и&nbsp;как записать класс на&nbsp;экскурсию.</p>
+          <p class="hero-intro">Маршруты, занятия и советы перед поездкой.</p>
         </div>
         <svg class="herbarium" viewBox="0 0 420 322" aria-hidden="true" focusable="false">
   <g fill="none" stroke="#a5bfaa" stroke-width="1" opacity=".28">
@@ -55,10 +55,6 @@
       </div>
     </section>
     <div class="shell guide-shell">
-    <aside class="preview-note" aria-label="О гиде">
-      <strong>Перед поездкой</strong>
-      <p>Перед поездкой уточните у парка часы работы, вход и условия записи.</p>
-    </aside>
     <nav class="topic-jumps" id="topic-jumps" aria-label="Темы гида">
         <a href="index.html#choice">Выбрать прогулку</a>
         <a href="index.html#activities">Занятия и экскурсии</a>
@@ -78,6 +74,7 @@
         </div>
         <button class="reset" type="button" id="guide-reset" aria-controls="question-list">Сбросить</button>
       </div>
+      <details class="guide-topics"><summary>Фильтр по темам</summary>
       <fieldset class="topic-filter">
         <legend>Темы</legend>
         <div class="chips"><button type="button" data-topic="all" aria-pressed="true" aria-controls="question-list">Все темы</button>
@@ -88,6 +85,7 @@
         <button type="button" data-topic="formats" aria-pressed="false" aria-controls="question-list">Отдых и события</button>
         </div>
       </fieldset>
+      </details>
       <p class="result-count" id="guide-count" role="status" aria-atomic="true"></p>
     </form>
     <div class="empty-state" id="guide-empty" hidden>
@@ -241,6 +239,10 @@
       </ul>
     </section>
     </div>
+    <aside class="preview-note" aria-label="О гиде">
+      <strong>Перед поездкой</strong>
+      <p>Перед поездкой уточните у парка часы работы, вход и условия записи.</p>
+    </aside>
     </div>
   </main>
   <footer class="site-foot">

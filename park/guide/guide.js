@@ -65,6 +65,8 @@
   }
   window.addEventListener("pageshow", update);
   update();
+  const topics = filters.querySelector(".guide-topics");
+  if (topics && matchMedia("(min-width: 44rem)").matches) topics.open = true;
   filters.hidden = false;
   jumps.hidden = true;
 })();
