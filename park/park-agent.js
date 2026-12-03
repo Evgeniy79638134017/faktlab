@@ -77,6 +77,21 @@
       "В парке можно посмотреть сенсорные клумбы и пруд. В материалах также показана тактильная дорожка; её доступность уточните перед поездкой. Самостоятельная прогулка бесплатна.", "o-sensornom-parke", PLAN]
   ].map(([id, title, pattern, text, slug, action]) => ({ id, title, pattern, text, source: guide(slug), action }));
 
+  const namedQuests = [
+    ["aroma", "Бюро пропавших запахов", /(?:^| )бюро (?:пропавш[а-я]+ )?запах[а-я]*(?: |$)/,
+      "Семья сравнивает ароматы и рисунки листьев, а в финале подбирает подписи к образцам. Можно участвовать по рисункам, не нюхая. Ориентир — 35–45 минут."],
+    ["sound", "Тайное радио парка", /(?:^| )тайн[а-я]* радио(?: парка)?(?: |$)/,
+      "На трёх остановках семья отмечает звуки на карте, а в финале угадывает, откуда они. Записывать звуки на телефон не нужно. Ориентир — 25–35 минут."],
+    ["texture", "Шифр босоногой тропы", /(?:^| )шифр босоног[а-я]* троп[а-я]*(?: |$)/,
+      "Семья сравнивает фактуры и придумывает для них знаки. В финале можно на ощупь узнать образец из мешочка. Разуваться не обязательно. Ориентир — 25–35 минут."],
+  ].map(([code, title, pattern, text]) => ({
+    id: "quest-" + code, title, pattern,
+    text: text + " Дату и возможность провести квест подтвердит парк.",
+    source: ["Все семейные квесты", "#quests"],
+    action: ["Добавить квест в план", "#plan", code],
+  }));
+  const questTopics = new Set(["quests", "scents", "barefoot", "children", "overview"]);
+
   const sensitive = /здоров|медицин|медсовет|леч[еиу]|лечит|лечат|вылеч|терап|реабилита|диагноз|бол[еи][зит]|врач|лекарств|таблет|противопоказ|аллерг|астм|давлени|беремен|инфаркт|эпилеп|укус|отрав|травм|аутиз|(?:^| )рас(?: |$)|сенсорн.{0,10}перегруз|депресс|тревож|стресс|болит|диабет|бронхит|полезн.{0,12}(?:сну|организ|нерв)/;
   const personal = /\b[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}\b|(?:\+?\d[\s().–—-]*){10,}|мой номер|мой телефон|меня зовут|код из смс/i;
   const fallback = {
@@ -120,6 +135,10 @@
       if (salute.test(part)) continue;
       if (sensitive.test(part)) { add(medical); continue; }
       let matched = facts.filter((entry) => entry.pattern.test(part));
+      const exactQuests = namedQuests.filter((entry) => entry.pattern.test(part));
+      if (exactQuests.length) {
+        matched = [...exactQuests, ...matched.filter(({ id }) => !questTopics.has(id))];
+      }
       const has = (id) => matched.some((entry) => entry.id === id);
       if (!has("pair") && /(?:^| )(?:нас двое|для двоих|вдвоем)(?: |$)/.test(part) && /экскурс|гидом/.test(whole)) {
         matched.push(facts.find((entry) => entry.id === "pair"));
@@ -260,9 +279,14 @@
       title.focus({ preventScroll: true });
     }
 
-    function link([text, href]) {
+    function link([text, href, quest]) {
       const el = node("a", "", text);
       el.href = href;
+      if (href === "#plan" && ["aroma", "sound", "texture"].includes(quest)) {
+        el.dataset.planSource = "quest-card";
+        el.dataset.planKind = "tour";
+        el.dataset.planQuest = quest;
+      }
       if (href[0] === "#") {
         el.addEventListener("click", () => {
           jumpTarget = document.querySelector(href + " h2") || document.querySelector(href);
