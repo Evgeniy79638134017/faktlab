@@ -4,170 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Гостевая проба ИИ-агентов · Бизнес на Амуре. ИИ в деле</title>
+<title>Бизнес на Амуре. ИИ в деле</title>
 <style>
-  :root {
-    color-scheme: light;
-    --bg: #f5f4ed;
-    --paper: #fffdf7;
-    --text: #192b27;
-    --muted: #495d55;
-    --green: #12574a;
-    --forest: #162f2a;
-    --soft: #e9f2e9;
-    --line: #cad8cf;
-  }
-  * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.55 "Segoe UI", Arial, sans-serif; }
-  .page { width: min(100% - 42px, 1060px); margin-inline: auto; }
-  header { color: var(--paper); background: var(--forest); padding: clamp(28px, 6vw, 72px) 0; }
-  header p { margin: 0; }
-  .event { color: #c6e7d7; font-size: .93rem; }
-  h1, h2, h3 { margin: 0; line-height: 1.14; }
-  h1 { font: 600 clamp(2.4rem, 6vw, 4.2rem)/1.02 Georgia, serif; margin: .75rem 0 1.1rem; text-wrap: balance; max-width: 19ch; }
-  header p:last-child { max-width: 63ch; color: #e3f0e6; }
-  h2 { font-size: clamp(1.5rem, 4vw, 2.05rem); margin-bottom: .65rem; }
-  h3 { font-size: 1.12rem; margin-bottom: .55rem; }
-  nav { display: flex; flex-wrap: wrap; gap: .5rem 1.05rem; padding: .95rem 0; }
-  a { color: var(--green); text-underline-offset: .19rem; }
-  a:focus-visible, button:focus-visible, pre:focus-visible { outline: 3px solid #aa5223; outline-offset: 3px; }
-  section { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: clamp(1.15rem, 3.3vw, 2rem); margin-bottom: 1rem; scroll-margin-top: .6rem; }
-  p { margin: .5rem 0 .85rem; }
-  p:last-child { margin-bottom: 0; }
-  ol { padding-left: 1.35rem; margin: 0; }
-  li + li { margin-top: .35rem; }
-  .ways { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.4rem; margin: 1rem 0; }
-  .way { border-top: 1px solid var(--line); padding-top: .85rem; }
-  .meta { color: var(--muted); }
-  .copy-row { display: flex; flex-wrap: wrap; gap: .6rem .9rem; align-items: center; margin: .9rem 0 .45rem; }
-  button { font: 600 .94rem/1.2 "Segoe UI", Arial, sans-serif; padding: .58rem .8rem; color: #fff; background: var(--green); border: 1px solid var(--green); border-radius: 6px; cursor: pointer; }
-  button:hover { background: var(--forest); }
-  button[hidden] { display: none; }
-  .copy-note { color: var(--muted); font-size: .9rem; }
-  pre { margin: 0; font: inherit; padding: .8rem 1rem; border: 1px solid var(--line); border-inline-start: 4px solid var(--green); background: var(--soft); border-radius: 8px; white-space: pre-wrap; overflow-wrap: anywhere; }
-  footer { color: var(--muted); font-size: .9rem; padding: .55rem 0 1.45rem; }
-  @media (max-width: 680px) { .page { width: min(100% - 24px, 1060px); } .ways { grid-template-columns: 1fr; gap: 1rem; } }
-  header p:not(.event) { max-width: 58ch; color: #e3f0e6; }
-  .hero-actions { display: flex; flex-wrap: wrap; gap: .75rem 1rem; margin-top: 1.45rem; align-items: center; }
-  .hero-actions a { display: inline-flex; min-height: 46px; align-items: center; font-weight: 650; }
-  .primary { background: #dcf4e5; color: #102e26; border-radius: 7px; padding: .62rem 1rem; text-decoration: none; }
-  .primary:hover { background: white; }
-  .secondary { color: #f4fff8; }
-  nav a { padding-block: .28rem; }
-  @media (max-width: 420px) {
-    .hero-actions .primary { width: 100%; justify-content: center; }
-  }
+:root{color-scheme:light;background:#f0f5f4;color:#182c34;font:18px/1.55 system-ui,sans-serif}
+body{margin:0}main{max-width:540px;margin:9vh auto;padding:28px 22px}
+h1{font-size:clamp(31px,6vw,47px);line-height:1.1;margin:0 0 24px}
+p{margin:0 0 25px}
+a{display:inline-block;background:#115e66;color:#fff;font-weight:650;padding:13px 20px;border-radius:8px;text-decoration:none}
+a:focus-visible{outline:3px solid #182c34;outline-offset:4px}
 </style>
 </head>
 <body>
-<header>
-  <div class="page">
-    <p class="event">«Бизнес на Амуре. ИИ в деле» · 11 декабря 2026</p>
-    <h1>Гостевая проба ИИ-агентов</h1>
-    <p>Попробуйте агента на задаче для бизнеса. В комплекте три примера: ответ на обращение клиента, сценарий Reels и план монтажа по расшифровке.</p>
-    <div class="hero-actions">
-      <a class="primary" href="./guest-agent.zip" download="Гостевая_проба_ИИ_агентов.zip">Скачать бесплатный комплект</a>
-      <a class="secondary" href="#start">Как начать</a>
-    </div>
-  </div>
-</header>
-<nav class="page" aria-label="Разделы памятки">
-  <a href="#business">Рабочий процесс</a>
-  <a href="#reels">Сценарий Reels</a>
-  <a href="#editing">План монтажа</a>
-</nav>
-<main class="page">
-  <section id="start">
-    <h2>Как начать</h2>
-    <div class="ways">
-      <div class="way">
-        <h3>В Codex</h3>
-        <ol>
-          <li>Скачайте и распакуйте архив с этой страницы. Откройте Codex. Если он ещё не установлен, пройдите <a href="https://faktlab.ru/codex-start/">шаги 1–7 инструкции по настройке</a>.</li>
-          <li>Добавьте локальный проект и выберите распакованную папку «Гостевая_проба_ИИ_агентов». Внутри должны быть файлы <code>AGENTS.md</code> и <code>СТАРТ.html</code>.</li>
-          <li>Откройте новый чат в этой папке. Скопируйте один запрос ниже и отправьте его сообщением. Ответ появится в этом чате.</li>
-        </ol>
-      </div>
-      <div class="way">
-        <h3>В доступной текстовой нейросети</h3>
-        <ol>
-          <li>Откройте новый чат в сервисе, который уже доступен вам.</li>
-          <li>Скопируйте один запрос ниже целиком и отправьте. Условия и учебные данные уже внутри запроса.</li>
-          <li>Сравните ответ с проверкой под запросом. Чтобы попробовать свою задачу, замените учебные вводные на обезличенные.</li>
-        </ol>
-      </div>
-    </div>
-    <p class="meta">Для всех трёх проб достаточно текста. Оставьте имена, телефоны, документы клиентов и пароли вне чата.</p>
-  </section>
-  <section id="business">
-    <h2>Ассистент для одного рабочего процесса</h2>
-    <p>Попробуйте на типовом обращении клиента. За два шага получится описание процесса и проверенный по памятке черновик ответа.</p>
-    <div class="copy-row">
-      <button type="button" data-copy="business-prompt" hidden>Копировать запрос</button>
-      <span id="business-prompt-status" class="copy-note" aria-live="polite">Можно выделить и скопировать текст в блоке.</span>
-    </div>
-    <pre id="business-prompt" tabindex="0">Ты помогаешь предпринимателю разобрать один повторяемый процесс. Отвечай по-русски, текстом в этом чате. Используй только учебные сведения ниже. Ничего не отправляй от моего имени.
-
-Учебная ситуация. У мастерской ремонта техники часто спрашивают цену и время приёма. В памятке мастерской сказано, что цену ремонта сообщают после диагностики, а свободное время подтверждает администратор. Клиент спрашивает: «Стиральная машина гудит и не сливает воду. Во сколько обойдётся ремонт? Можно привезти завтра?» Марку и модель он не указал.
-
-Шаг 1. В четырёх строках опиши процесс. Что получает сотрудник, какой ответ ему нужен, что он должен подтвердить и как замерит время до готового ответа.
-
-Шаг 2. Напиши короткий черновик ответа клиенту и проверь его по памятке. Под черновиком укажи, чего не хватает и что должен подтвердить администратор. Не придумывай цену, диагноз или свободное время. Дай оба шага сразу на учебном примере.</pre>
-    <p class="meta"><strong>Проверьте ответ.</strong> Есть оба шага. В черновике уточняется модель техники, а цену и время подтверждает человек.</p>
-  </section>
-  <section id="reels">
-    <h2>Мини-агент для Reels</h2>
-    <p>Возьмите простую идею и проверьте, хватает ли сценария, чтобы снять ролик на телефон.</p>
-    <div class="copy-row">
-      <button type="button" data-copy="reels-prompt" hidden>Копировать запрос</button>
-      <span id="reels-prompt-status" class="copy-note" aria-live="polite">Можно выделить и скопировать текст в блоке.</span>
-    </div>
-    <pre id="reels-prompt" tabindex="0">Ты помогаешь придумать и написать сценарий короткого вертикального Reels. Ответь по-русски, текстом в этом чате.
-
-Учебная задача. Владелец мастерской хочет показать, что прислать перед обращением по ремонту. Зритель впервые видит мастерскую. После просмотра он должен запомнить две вещи: нужна модель техники и короткое описание симптома. Для съёмки есть телефон, стиральная машина и руки мастера. Представь, что табличка с моделью учебная, без серийного номера. Готовых фото, отзывов и замеров нет.
-
-Сделай сценарий на 20–30 секунд. В первой сцене зритель должен сразу понять, о каком вопросе ролик. Для каждой сцены укажи время, что снять, и реплику или короткий титр. Ниже дай весь текст озвучки одним блоком. В конце проверь суммарную длительность. Используй только названные предметы. Не добавляй цены, обещания результата и неподтверждённые отзывы.</pre>
-    <p class="meta"><strong>Проверьте ответ.</strong> Время сходится, понятно, что снимать в каждой сцене, а зритель узнает, какие два сведения нужны мастерской.</p>
-  </section>
-  <section id="editing">
-    <h2>Мини-агент монтажа</h2>
-    <p>Дайте агенту расшифровку с таймкодами и получите черновой план склеек, который легко сверить с исходником.</p>
-    <div class="copy-row">
-      <button type="button" data-copy="editing-prompt" hidden>Копировать запрос</button>
-      <span id="editing-prompt-status" class="copy-note" aria-live="polite">Можно выделить и скопировать текст в блоке.</span>
-    </div>
-    <pre id="editing-prompt" tabindex="0">Ты помощник монтажёра. По учебной расшифровке ниже подготовь текстовый план короткого ролика. Цель — оставить объяснение о приёме заявки. Сохрани произнесённый смысл и используй данные интервалы.
-
-00:00–00:05  Ладно, начнём. Я, кажется, тут камеру поправлю.
-00:05–00:12  На входящей заявке сначала уточняем, какая у клиента модель техники.
-00:12–00:20  Потом проверяем симптомы и решаем, нужна ли диагностика.
-00:20–00:24  Подожди, пожалуйста, мне звонят.
-00:24–00:34  Если по переписке точную цену назвать нельзя, объясняем порядок диагностики и дальше предлагаем время.
-
-Назови интервалы, которые оставить и убрать. Для каждого объясни решение одной фразой. Для оставленных фрагментов укажи порядок, длительность и короткий титр. Посчитай итоговое время и назови места, где в редакторе стоит прослушать склейку. Не придумывай кадры, новые реплики или отсечки внутри интервала: по этой расшифровке видны только его начало и конец. Ответь текстом в этом чате.</pre>
-    <p class="meta"><strong>Проверьте ответ.</strong> В плане остаются три смысловых фрагмента на 25 секунд. Поправка камеры и звонок убраны. Прослушайте новое начало и переход с 00:20 на 00:24 по исходным таймкодам.</p>
-  </section>
+<main>
+<h1>Бизнес на Амуре. ИИ в деле</h1>
+<p>Чтобы получить инструкцию по запуску агента, откройте нашего бота в Telegram.</p>
+<a href="https://t.me/iishchenko_club_bot?start=ii_v_dele_20261211">Открыть бота в Telegram</a>
 </main>
-<footer class="page">ИИщенко LAB · Памятка к гостевой пробе</footer>
-<script>
-  for (const button of document.querySelectorAll("[data-copy]")) {
-    const prompt = document.getElementById(button.dataset.copy);
-    const status = document.getElementById(prompt.id + "-status");
-    button.hidden = false;
-    button.addEventListener("click", async () => {
-      try {
-        await navigator.clipboard.writeText(prompt.textContent);
-        status.textContent = "Запрос скопирован. Вставьте его в чат.";
-      } catch {
-        const range = document.createRange();
-        range.selectNodeContents(prompt);
-        const selection = window.getSelection();
-        selection.removeAllRanges();
-        selection.addRange(range);
-        status.textContent = "Запрос выделен. Скопируйте его и вставьте в чат.";
-      }
-    });
-  }
-</script>
 </body>
 </html>
